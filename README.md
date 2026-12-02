@@ -30,23 +30,23 @@ We will try to over-fit neural networks on the following images.
 <table>
     <thead>
         <tr>
-            <td></td>
-            <td>Depth: 1</td>
-            <td>Depth: 2</td>
-            <td>Depth: 3</td>
-            <td>Depth: 4</td>
-            <td>Depth: 5</td>
-            <td>Depth: 6</td>
-            <td>Depth: 7</td>
-            <td>Depth: 8</td>
-            <td>Depth: 9</td>
-            <td>Depth: 10</td>
+            <th></th>
+            <th>Depth: 1</th>
+            <th>Depth: 2</th>
+            <th>Depth: 3</th>
+            <th>Depth: 4</th>
+            <th>Depth: 5</th>
+            <th>Depth: 6</th>
+            <th>Depth: 7</th>
+            <th>Depth: 8</th>
+            <th>Depth: 9</th>
+            <th>Depth: 10</th>
         </tr>
     </thead>
 
     <tbody>
         <tr>
-            <td>Dimension: 4</td>
+            <th>Dimension: 4</th>
             <td>
                 <img src="./art/dog/webp/d0d70878-7c53-4a3c-9cb9-4b5f047cbd83.jpg" />
             </td>
