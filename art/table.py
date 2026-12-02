@@ -1,6 +1,7 @@
 import pandas
 
-category = "nature"
+category = "dog"
+content = "loss"
 data = pandas.read_csv(f"{category}/metadata.csv")
 dimensions = [4, 8, 16, 32, 64, 128, 256, 512]  
 print("<table>")
@@ -27,7 +28,12 @@ for dim in dimensions:
     print(f"\t\t\t<th>{dim}</th>")
     for i in range(len(dim_data)):
         filename = dim_data.iloc[i]["filename"]
-        print(f'\t\t\t<td><img src="./art/{category}/webp/{filename}.webp" /></td>')
+        loss = float(dim_data.iloc[i]["loss"])
+        if content == "image":
+            print(f'\t\t\t<td><img src="./art/{category}/webp/{filename}.webp" /></td>')
+        else:
+            print(f'\t\t\t<td>{loss:.15f}</td>')
+
     print("\t\t</tr>")
 
 print("\t</tbody>")
