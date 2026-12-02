@@ -47,6 +47,7 @@ We will try to over-fit neural networks on the following images.
     <tbody>
         <tr>
             <td>Dimension: **4**</td>
+            <!-- <td><img src="./art/dog/webp/" /></td> -->
         </tr>
     </tbody>
 </table>
