@@ -43,7 +43,6 @@ We will try to over-fit neural networks on the following images.
             <th>Depth: 10</th>
         </tr>
     </thead>
-
     <tbody>
         <tr>
             <th>Dimension: 4</th>
