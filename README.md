@@ -25,7 +25,7 @@ We will try to over-fit neural networks on the following images.
     </tbody>
 </table>
 
-## Depth Experiments
+## Results
 
 <table>
     <thead>
