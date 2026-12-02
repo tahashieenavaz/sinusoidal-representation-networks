@@ -24,3 +24,29 @@ We will try to over-fit neural networks on the following images.
         </tr>
     </tbody>
 </table>
+
+## Depth Experiments
+
+<table>
+    <thead>
+        <tr>
+            <td></td>
+            <td>Depth: **1**</td>
+            <td>Depth: **2**</td>
+            <td>Depth: **3**</td>
+            <td>Depth: **4**</td>
+            <td>Depth: **5**</td>
+            <td>Depth: **6**</td>
+            <td>Depth: **7**</td>
+            <td>Depth: **8**</td>
+            <td>Depth: **9**</td>
+            <td>Depth: **10**</td>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Dimension: **4**</td>
+        </tr>
+    </tbody>
+</table>
