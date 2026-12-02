@@ -444,6 +444,17 @@ I have tested the models on extreme conditions for this task. Only **1000 epochs
 			<td><img src="./art/omega/webp/target-nature_loss-0.025794539600610733_dimension-256_depth-3_omega-100.0.webp" /></td>
 			<td><img src="./art/omega/webp/target-nature_loss-0.025236768648028374_dimension-256_depth-3_omega-150.0.webp" /></td>
 		</tr>
+		<tr>
+			<th>Nature</th>
+			<td><img src="./art/omega/webp/target-rabbit_loss-0.0007479982450604439_dimension-256_depth-3_omega-1.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-rabbit_loss-0.0003561719204299152_dimension-256_depth-3_omega-5.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-rabbit_loss-7.377627480309457e-05_dimension-256_depth-3_omega-10.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-rabbit_loss-1.638699723116588e-05_dimension-256_depth-3_omega-20.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-rabbit_loss-1.8889386410592124e-05_dimension-256_depth-3_omega-30.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-rabbit_loss-0.0008376925834454596_dimension-256_depth-3_omega-50.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-rabbit_loss-0.020806889981031418_dimension-256_depth-3_omega-100.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-rabbit_loss-0.020805658772587776_dimension-256_depth-3_omega-150.0.webp" /></td>
+		</tr>
 	</tbody>
 
 </table>
