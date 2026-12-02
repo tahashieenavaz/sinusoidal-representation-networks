@@ -266,4 +266,4 @@ We will try to over-fit neural networks on the following images.
 			<tr><img src="./art/rabbit/webp/114d014e-8413-476e-8bf0-2d124ed4a596.webp" /></tr>
 			<tr><img src="./art/rabbit/webp/96603157-5dfb-4dae-8f19-7bfc11c682a0.webp" /></tr>
 	</tbody>
-</table
+</table>
