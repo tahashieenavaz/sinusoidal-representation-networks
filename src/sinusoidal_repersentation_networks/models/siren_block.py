@@ -13,8 +13,8 @@ class SirenBlock(torch.nn.Module):
         )
         self.omega = torch.nn.Parameter(torch.tensor(omega))
         bound = 1 / input_dimension if first else math.sqrt(6 / input_dimension) / omega
-        nn.init.uniform_(self.linear.weight, -bound, bound)
-        nn.init.uniform_(self.linear.bias, -bound, bound)
+        torch.nn.init.uniform_(self.linear.weight, -bound, bound)
+        torch.nn.init.uniform_(self.linear.bias, -bound, bound)
 
     def forward(self, x):
         return self.activation(self.omega * self.linear(self.normalization(x)))
