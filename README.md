@@ -46,18 +46,16 @@ We will try to over-fit neural networks on the following images.
     <tbody>
         <tr>
             <th>Dimension: 4</th>
-            <td>
-                <img src="./art/dog/webp/d0d70878-7c53-4a3c-9cb9-4b5f047cbd83.jpg" />
-            </td>
-            <td><img src="./art/dog/webp/64534d90-0c38-4893-bd94-c4657ce22962.jpg" /></td>
-            <td><img src="./art/dog/webp/cecc9844-09fc-455a-bda5-b4a92b6b2ffa.jpg" /></td>
-            <td><img src="./art/dog/webp/601f6cd1-e872-4f0b-85a1-55c72febd376.jpg" /></td>
-            <td><img src="./art/dog/webp/3cd72426-eb4e-4167-a076-ac1280f118de.jpg" /></td>
-            <td><img src="./art/dog/webp/91fc61a4-d117-4d29-8d64-adf65bbc3a31.jpg" /></td>
-            <td><img src="./art/dog/webp/159af4ea-87e1-4734-a695-17d36eb235c4.jpg" /></td>
-            <td><img src="./art/dog/webp/063d1cbe-e490-47c7-b991-aeac25479d28.jpg" /></td>
-            <td><img src="./art/dog/webp/d3c88784-f1f6-4cb1-a7e2-cc73d997fedb.jpg" /></td>
-            <td><img src="./art/dog/webp/b675ff4c-b115-4d7e-920d-e72b3b99f24c.jpg" /></td>
+            <td><img src="./art/dog/webp/d0d70878-7c53-4a3c-9cb9-4b5f047cbd83.webp" /></td>
+            <td><img src="./art/dog/webp/64534d90-0c38-4893-bd94-c4657ce22962.webp" /></td>
+            <td><img src="./art/dog/webp/cecc9844-09fc-455a-bda5-b4a92b6b2ffa.webp" /></td>
+            <td><img src="./art/dog/webp/601f6cd1-e872-4f0b-85a1-55c72febd376.webp" /></td>
+            <td><img src="./art/dog/webp/3cd72426-eb4e-4167-a076-ac1280f118de.webp" /></td>
+            <td><img src="./art/dog/webp/91fc61a4-d117-4d29-8d64-adf65bbc3a31.webp" /></td>
+            <td><img src="./art/dog/webp/159af4ea-87e1-4734-a695-17d36eb235c4.webp" /></td>
+            <td><img src="./art/dog/webp/063d1cbe-e490-47c7-b991-aeac25479d28.webp" /></td>
+            <td><img src="./art/dog/webp/d3c88784-f1f6-4cb1-a7e2-cc73d997fedb.webp" /></td>
+            <td><img src="./art/dog/webp/b675ff4c-b115-4d7e-920d-e72b3b99f24c.webp" /></td>
         </tr>
     </tbody>
 </table>
