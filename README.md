@@ -1,8 +1,7 @@
 # SIREN (Sinusoidal Representation Network) Experiments
 
-We will try to over-fit neural networks on the following images.
 
-<div align="center">
+<!-- <div align="center">
     <table width="100%">
         <thead>
             <tr>
@@ -25,7 +24,9 @@ We will try to over-fit neural networks on the following images.
             </tr>
         </tbody>
     </table>
-</div>
+</div> -->
+
+We will try to over-fit neural networks on the following images.
 
 I have tested the models on extreme conditions for this task. Only **1000 epochs** using **Adam optimizer** with a **learning rate of 0.001** and **no weight decay**
 
