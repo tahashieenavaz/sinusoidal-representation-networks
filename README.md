@@ -3,12 +3,13 @@
 We will try to over-fit neural networks on the following images.
 
 <table>
-    <tr>
-        <td>Dog</td>
-        <td>Nature</td>
-        <td>Rabbit</td>
-    </tr>
-
+    <thead>
+        <tr>
+            <td>Dog</td>
+            <td>Nature</td>
+            <td>Rabbit</td>
+        </tr>
+    </thead>
     <tr>
         <td>
             <img src="./art/original/dog.jpg />
