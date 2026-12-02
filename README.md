@@ -30,22 +30,22 @@ We will try to over-fit neural networks on the following images.
 <table>
     <thead>
         <tr>
-            <th></th>
-            <th>Depth: 1</th>
-            <th>Depth: 2</th>
-            <th>Depth: 3</th>
-            <th>Depth: 4</th>
-            <th>Depth: 5</th>
-            <th>Depth: 6</th>
-            <th>Depth: 7</th>
-            <th>Depth: 8</th>
-            <th>Depth: 9</th>
-            <th>Depth: 10</th>
+            <th>Dimension ↓ / Depth →</th>
+            <th>1</th>
+            <th>2</th>
+            <th>3</th>
+            <th>4</th>
+            <th>5</th>
+            <th>6</th>
+            <th>7</th>
+            <th>8</th>
+            <th>9</th>
+            <th>10</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <th>Dimension: 4</th>
+            <th>4</th>
             <td><img src="./art/dog/webp/d0d70878-7c53-4a3c-9cb9-4b5f047cbd83.webp" /></td>
             <td><img src="./art/dog/webp/64534d90-0c38-4893-bd94-c4657ce22962.webp" /></td>
             <td><img src="./art/dog/webp/cecc9844-09fc-455a-bda5-b4a92b6b2ffa.webp" /></td>
@@ -56,6 +56,19 @@ We will try to over-fit neural networks on the following images.
             <td><img src="./art/dog/webp/063d1cbe-e490-47c7-b991-aeac25479d28.webp" /></td>
             <td><img src="./art/dog/webp/d3c88784-f1f6-4cb1-a7e2-cc73d997fedb.webp" /></td>
             <td><img src="./art/dog/webp/b675ff4c-b115-4d7e-920d-e72b3b99f24c.webp" /></td>
+        </tr>
+        <tr>
+            <th>8</th>
+            <td><img src="./art/dog/webp/37074d7a-7af3-4c93-bc8e-8614968c71ac.webp" /></td>
+            <td><img src="./art/dog/webp/61a2880f-ca2d-430b-9087-73cca3c52857.webp" /></td>
+            <td><img src="./art/dog/webp/ed273e12-fb5b-46fa-a38e-36c151e923a1.webp" /></td>
+            <td><img src="./art/dog/webp/68145d08-6ff5-4d5a-8646-46a21a8fa3bc.webp" /></td>
+            <td><img src="./art/dog/webp/2964beb1-c607-48df-acdc-1fe937364caa.webp" /></td>
+            <td><img src="./art/dog/webp/7f09f01e-09bb-4714-aa86-94aff7c47c8e.webp" /></td>
+            <td><img src="./art/dog/webp/67a9d494-46a0-48e7-8191-e6a95bbceb43.webp" /></td>
+            <td><img src="./art/dog/webp/ae979b55-dbfb-42a0-8ac6-d15f007e9003.webp" /></td>
+            <td><img src="./art/dog/webp/86fa0478-820a-4cee-ac15-7fce686e4b75.webp" /></td>
+            <td><img src="./art/dog/webp/585add21-cf4d-41bf-83fd-0cf6568db03d.webp" /></td>
         </tr>
     </tbody>
 </table>
