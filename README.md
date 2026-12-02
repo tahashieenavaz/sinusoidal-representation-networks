@@ -13,13 +13,13 @@ We will try to over-fit neural networks on the following images.
     <tbody>
         <tr>
             <td>
-                <img src="./art/original/dog.jpg" />
+                <img src="./art/original/dog.jpg" width="33%" />
             </td>
             <td>
-                <img src="./art/original/nature.jpg" />
+                <img src="./art/original/nature.jpg" width="33%" />
             </td>
             <td>
-                <img src="./art/original/rabbit.jpg" />
+                <img src="./art/original/rabbit.jpg" width="33%" />
             </td>
         </tr>
     </tbody>
