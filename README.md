@@ -122,5 +122,18 @@ We will try to over-fit neural networks on the following images.
             <td><img src="./art/dog/webp/8e51d819-4485-4617-994f-275c84057614.webp" /></td>
             <td><img src="./art/dog/webp/4d4d8b55-38ac-4b00-a459-c0d8554e81b5.webp" /></td>
         </tr>
+        <tr>
+            <th>256</th>
+            <td><img src="./art/dog/webp/6d2eff6b-e874-46dc-9214-ef6f41064eeb.webp" /></td>
+            <td><img src="./art/dog/webp/82f26987-0389-42d8-a7a9-7121273be37d.webp" /></td>
+            <td><img src="./art/dog/webp/cbb8c7b7-9c43-4543-bfcb-7b243650d9bd.webp" /></td>
+            <td><img src="./art/dog/webp/bae1bc57-48cd-40e4-9d0f-0ae72030c053.webp" /></td>
+            <td><img src="./art/dog/webp/c23bfe34-77e0-4222-8a5b-b8eefa4030f0.webp" /></td>
+            <td><img src="./art/dog/webp/854a3536-50b7-4b15-ae8c-f82669582b1a.webp" /></td>
+            <td><img src="./art/dog/webp/afa2b178-5dbf-4b7f-974d-0f442046e7dc.webp" /></td>
+            <td><img src="./art/dog/webp/530077fa-385b-4c6b-beb7-4bf1e619e0d0.webp" /></td>
+            <td><img src="./art/dog/webp/128d1950-e947-4fc0-be21-572716389278.webp" /></td>
+            <td><img src="./art/dog/webp/d4cfac6f-262f-4f5f-a524-cf1f0d7325f5.webp" /></td>
+        </tr>
     </tbody>
 </table>
