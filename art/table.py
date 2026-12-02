@@ -1,6 +1,7 @@
 import pandas
 
-data = pandas.read_csv("rabbit/metadata.csv")
+category = "nature"
+data = pandas.read_csv(f"{category}/metadata.csv")
 dimensions = [4, 8, 16, 32, 64, 128, 256, 512]  
 print("<table>")
 print("""\t<thead>
@@ -26,7 +27,7 @@ for dim in dimensions:
     print(f"\t\t\t<th>{dim}</th>")
     for i in range(len(dim_data)):
         filename = dim_data.iloc[i]["filename"]
-        print(f'\t\t\t<td><img src="./art/rabbit/webp/{filename}.webp" /></td>')
+        print(f'\t\t\t<td><img src="./art/{category}/webp/{filename}.webp" /></td>')
     print("\t\t</tr>")
 
 print("\t</tbody>")

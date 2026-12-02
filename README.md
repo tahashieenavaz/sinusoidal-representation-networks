@@ -274,3 +274,127 @@ We will try to over-fit neural networks on the following images.
 		</tr>
 	</tbody>
 </table>
+
+<table>
+	<thead>
+		<tr>
+			<th>Dimension ↓ / Depth →</th>
+			<th>1</th>
+			<th>2</th>
+			<th>3</th>
+			<th>4</th>
+			<th>5</th>
+			<th>6</th>
+			<th>7</th>
+			<th>8</th>
+			<th>9</th>
+			<th>10</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th>4</th>
+			<td><img src="./art/nature/webp/63f1c439-b4c9-44a9-a53e-649d887f4719.webp" /></td>
+			<td><img src="./art/nature/webp/0afcd6f9-6bd8-4dff-bf00-dea492527d91.webp" /></td>
+			<td><img src="./art/nature/webp/6e15c4af-4b74-47dc-a166-df1060bfcf6a.webp" /></td>
+			<td><img src="./art/nature/webp/6c73dea7-1be9-431d-9dcf-893936c9a707.webp" /></td>
+			<td><img src="./art/nature/webp/6fd25bbe-7a30-4ba2-ad5f-2f794b5d8d99.webp" /></td>
+			<td><img src="./art/nature/webp/b6281e88-5d9d-40c8-8e73-68ce0c0e7425.webp" /></td>
+			<td><img src="./art/nature/webp/609d09c2-9f9f-4436-a4d4-08d04f212628.webp" /></td>
+			<td><img src="./art/nature/webp/82e44039-ddf4-46fa-849a-398517c668e5.webp" /></td>
+			<td><img src="./art/nature/webp/937d1b6c-30ed-41de-b1b3-9902cbe510fd.webp" /></td>
+			<td><img src="./art/nature/webp/46c60d0e-8aae-49fb-ba3c-775e90125c22.webp" /></td>
+		</tr>
+		<tr>
+			<th>8</th>
+			<td><img src="./art/nature/webp/ffd2a84d-398d-4849-b5c5-572b6e71ef51.webp" /></td>
+			<td><img src="./art/nature/webp/50ecd77d-6e17-44a1-84f5-45f666cde3d4.webp" /></td>
+			<td><img src="./art/nature/webp/036531f5-e618-4f46-8766-20406d69203c.webp" /></td>
+			<td><img src="./art/nature/webp/38427689-7799-4300-91b1-cc9a5861c8ec.webp" /></td>
+			<td><img src="./art/nature/webp/38ebcdbf-b40c-4fdc-966d-5516365eae42.webp" /></td>
+			<td><img src="./art/nature/webp/a1ca4348-93c1-4003-bb99-9c30c4f9894f.webp" /></td>
+			<td><img src="./art/nature/webp/794f6e08-3e9a-4fe6-bb0a-0dddbb4f988c.webp" /></td>
+			<td><img src="./art/nature/webp/ba7bf122-af20-471b-8015-0b9613e61aee.webp" /></td>
+			<td><img src="./art/nature/webp/62b312e4-2015-4450-bc3d-c04cfe734abc.webp" /></td>
+			<td><img src="./art/nature/webp/0b6d5b39-a50c-467c-b19a-9c710a10885d.webp" /></td>
+		</tr>
+		<tr>
+			<th>16</th>
+			<td><img src="./art/nature/webp/9add3b53-e965-4d1b-825b-d71bb5d3d35e.webp" /></td>
+			<td><img src="./art/nature/webp/a4bb78fe-e50b-463e-8298-e4fa164d00c9.webp" /></td>
+			<td><img src="./art/nature/webp/e01733c5-a975-4462-adcc-79152948af06.webp" /></td>
+			<td><img src="./art/nature/webp/9075f3a4-60f8-4712-9c3d-0d259a55a6cd.webp" /></td>
+			<td><img src="./art/nature/webp/92e6b72b-6e5a-412b-acc0-c486956230cd.webp" /></td>
+			<td><img src="./art/nature/webp/985c40a1-6684-4688-bcd4-df3142705ed3.webp" /></td>
+			<td><img src="./art/nature/webp/a2bc70d8-74f9-473d-b81a-0cacb42e91d8.webp" /></td>
+			<td><img src="./art/nature/webp/6b999669-b2e5-4bc9-9794-4faa9fbda2e2.webp" /></td>
+			<td><img src="./art/nature/webp/edaca06e-7d06-49d8-bb07-37f3eb38e6e5.webp" /></td>
+			<td><img src="./art/nature/webp/b7e7884d-7b81-4c19-b6d5-c7f83e5848ad.webp" /></td>
+		</tr>
+		<tr>
+			<th>32</th>
+			<td><img src="./art/nature/webp/6ea0797f-082e-429b-ae6b-ded79c590b41.webp" /></td>
+			<td><img src="./art/nature/webp/9086c43a-4287-47b0-890f-949df714e308.webp" /></td>
+			<td><img src="./art/nature/webp/d048b607-f372-434c-86ec-9a0fadbc497e.webp" /></td>
+			<td><img src="./art/nature/webp/3ce19c4a-ca05-4422-af13-99a981f57aa9.webp" /></td>
+			<td><img src="./art/nature/webp/4c6ffbfc-cb13-4e2c-ad73-5eb0ebaeaf62.webp" /></td>
+			<td><img src="./art/nature/webp/14a12d0f-4175-4d62-bc8b-6bee73a17c6c.webp" /></td>
+			<td><img src="./art/nature/webp/bc57dd00-cfc1-4c15-9934-1bf4aaf0d3d7.webp" /></td>
+			<td><img src="./art/nature/webp/5b77e586-7205-4be1-9aed-c2c815d9563a.webp" /></td>
+			<td><img src="./art/nature/webp/450ac63f-aa04-4534-9039-b264160e2a2e.webp" /></td>
+			<td><img src="./art/nature/webp/af97d9cb-f715-4c31-9185-89edd848ef1e.webp" /></td>
+		</tr>
+		<tr>
+			<th>64</th>
+			<td><img src="./art/nature/webp/8106f1b8-8e4d-4c15-b48a-974784846fa4.webp" /></td>
+			<td><img src="./art/nature/webp/dd23c569-d932-4a0a-a416-4043e64dde23.webp" /></td>
+			<td><img src="./art/nature/webp/c29a3bcf-f66c-4daa-9fb7-3ae999ac7cc1.webp" /></td>
+			<td><img src="./art/nature/webp/1d4a1392-c477-4851-a09e-faf8877e068d.webp" /></td>
+			<td><img src="./art/nature/webp/d322101d-0158-4c86-8fa6-c236a572ecff.webp" /></td>
+			<td><img src="./art/nature/webp/97aa86fe-2cb2-4b82-a931-b41bb82a40b0.webp" /></td>
+			<td><img src="./art/nature/webp/41e0504c-aef2-4e44-a8c3-f8a8d56815a2.webp" /></td>
+			<td><img src="./art/nature/webp/be807f26-0e0e-4a76-b8d4-8574d86bdeac.webp" /></td>
+			<td><img src="./art/nature/webp/443aa326-04c9-4397-92c9-01442be7504c.webp" /></td>
+			<td><img src="./art/nature/webp/6ca2125c-a842-487f-a23e-5300f75dc9ce.webp" /></td>
+		</tr>
+		<tr>
+			<th>128</th>
+			<td><img src="./art/nature/webp/9010f665-fe2c-4b04-bc82-ba2287d2de46.webp" /></td>
+			<td><img src="./art/nature/webp/0785c540-68e2-42d9-bcbb-95c26be49861.webp" /></td>
+			<td><img src="./art/nature/webp/cc8cf587-3039-4d40-a6ee-62b28b9cc130.webp" /></td>
+			<td><img src="./art/nature/webp/5adbb459-89ca-4241-8fd9-54d6b729008b.webp" /></td>
+			<td><img src="./art/nature/webp/46b8634e-10af-407f-a482-d3293a3ff0db.webp" /></td>
+			<td><img src="./art/nature/webp/1c01fb65-e8be-432d-b657-ba172968c0b3.webp" /></td>
+			<td><img src="./art/nature/webp/cad6b723-314d-4f8e-b1a0-f792795304af.webp" /></td>
+			<td><img src="./art/nature/webp/9a950fae-04e8-4dc1-830c-a19013fb7c2c.webp" /></td>
+			<td><img src="./art/nature/webp/28d0f304-7964-4326-a9c1-66a6a48ec8b1.webp" /></td>
+			<td><img src="./art/nature/webp/42e7b28f-15fd-4b1c-8519-59fefb14f9dc.webp" /></td>
+		</tr>
+		<tr>
+			<th>256</th>
+			<td><img src="./art/nature/webp/c2723fd4-9c10-4894-ac71-629fb284a0fc.webp" /></td>
+			<td><img src="./art/nature/webp/0921d14f-d085-4cc6-bcb0-9ba0200c8ca9.webp" /></td>
+			<td><img src="./art/nature/webp/85639c0a-f556-45f1-945c-3f70de145557.webp" /></td>
+			<td><img src="./art/nature/webp/c6cdb7af-acc5-44ce-95d7-fab6e48e16cc.webp" /></td>
+			<td><img src="./art/nature/webp/2269bca9-f062-474a-9ec3-bcb294caebc0.webp" /></td>
+			<td><img src="./art/nature/webp/62f0406d-db09-4d0c-a87c-67f5df77ef0d.webp" /></td>
+			<td><img src="./art/nature/webp/a501d576-2232-4ec3-ac30-3dbad08855f8.webp" /></td>
+			<td><img src="./art/nature/webp/e6a5ec04-8eed-4ad0-95a8-dd3bad642222.webp" /></td>
+			<td><img src="./art/nature/webp/924e63a2-42e7-464e-b51e-54524132a30a.webp" /></td>
+			<td><img src="./art/nature/webp/9085959e-1513-426a-83b1-ef383e3c5a0e.webp" /></td>
+		</tr>
+		<tr>
+			<th>512</th>
+			<td><img src="./art/nature/webp/801c988e-c682-4bf3-9d69-e6c7a9c1261f.webp" /></td>
+			<td><img src="./art/nature/webp/1e99c186-aa1c-44f2-b67a-5a34bf177b0e.webp" /></td>
+			<td><img src="./art/nature/webp/c70c1bd7-b3f9-4e43-914a-1f56c35dde3a.webp" /></td>
+			<td><img src="./art/nature/webp/ccdc552a-f4f0-42c0-90be-21e91859ec61.webp" /></td>
+			<td><img src="./art/nature/webp/3b51bf8a-0e63-40b0-a104-b8d99b9039df.webp" /></td>
+			<td><img src="./art/nature/webp/893e9d57-9a0c-4074-a30e-d48f103c0eb6.webp" /></td>
+			<td><img src="./art/nature/webp/2c864086-7607-43d8-ab72-72e9cf673330.webp" /></td>
+			<td><img src="./art/nature/webp/ab2cc899-9327-4952-805f-b034f2032e2a.webp" /></td>
+			<td><img src="./art/nature/webp/352479ac-6a6f-4413-b32b-d561c9db5dda.webp" /></td>
+			<td><img src="./art/nature/webp/102522e9-b9d6-4fd6-8042-50234171ff74.webp" /></td>
+		</tr>
+	</tbody>
+</table>
