@@ -27,6 +27,8 @@ We will try to over-fit neural networks on the following images.
     </table>
 </div>
 
+I have tested the models on extreme conditions for this task. Only **1000 epochs** using **Adam optimizer** with a **learning rate of 0.001** and **no weight decay**
+
 ## Results
 
 <table>
