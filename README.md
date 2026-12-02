@@ -30,9 +30,7 @@ We will try to over-fit neural networks on the following images.
 <table>
     <thead>
         <tr>
-            <th>
-                <sub>Dimension ↓</sub> / <sup>Depth →</sup>
-            </th>
+            <th>Dimension ↓ / Depth →</th>
             <th>1</th>
             <th>2</th>
             <th>3</th>
