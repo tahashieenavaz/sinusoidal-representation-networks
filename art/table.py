@@ -26,9 +26,8 @@ for dim in dimensions:
     print(f"\t\t\t<th>{dim}</th>")
     for i in range(len(dim_data)):
         filename = dim_data.iloc[i]["filename"]
-        print(f'\t\t\t<tr><img src="./art/rabbit/webp/{filename}.webp" /></tr>')
+        print(f'\t\t\t<td><img src="./art/rabbit/webp/{filename}.webp" /></td>')
+    print("\t\t</tr>")
 
 print("\t</tbody>")
 print("</table>")
-
-
