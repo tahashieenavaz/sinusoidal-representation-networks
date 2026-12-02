@@ -1,6 +1,6 @@
 import pandas
 
-category = "dog"
+category = "rabbit"
 content = "loss"
 data = pandas.read_csv(f"{category}/metadata.csv")
 dimensions = [4, 8, 16, 32, 64, 128, 256, 512]  
