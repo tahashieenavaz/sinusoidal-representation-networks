@@ -2,9 +2,30 @@
 
 We will try to over-fit neural networks on the following images.
 
-| Dog | Nature | Rabbit |
-|:---:|:---:|:---:|
-| <img src="./art/original/dog.jpg" width="100%"> | <img src="./art/original/nature.jpg" width="100%"> | <img src="./art/original/rabbit.jpg" width="100%"> |
+<div align="center">
+    <table width="100%">
+        <thead>
+            <tr>
+                <td>Dog</td>
+                <td>Nature</td>
+                <td>Rabbit</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td width="33%">
+                    <img src="./art/original/dog.jpg" width="100%" />
+                </td>
+                <td width="33%">
+                    <img src="./art/original/nature.jpg" width="100%" />
+                </td>
+                <td width="33%">
+                    <img src="./art/original/rabbit.jpg" width="100%" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
 
 ## Results
 
