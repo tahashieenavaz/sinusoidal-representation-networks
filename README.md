@@ -423,14 +423,14 @@ I have tested the models on extreme conditions for this task. Only **1000 epochs
 	<tbody>
 		<tr>
 			<th>Dog</th>
-			<td><img src="./art/omega/target-dog_loss-0.0018736320780590177_dimension-256_depth-3_omega-1.0.webp" /></td>
-			<td><img src="./art/omega/target-dog_loss-0.0010113067692145705_dimension-256_depth-3_omega-5.0.webp" /></td>
-			<td><img src="./art/omega/target-dog_loss-0.00041115746716968715_dimension-256_depth-3_omega-10.0.webp" /></td>
-			<td><img src="./art/omega/target-dog_loss-2.4936478439485654e-05_dimension-256_depth-3_omega-20.0.webp" /></td>
-			<td><img src="./art/omega/target-dog_loss-7.125861884560436e-05_dimension-256_depth-3_omega-30.0.webp" /></td>
-			<td><img src="./art/omega/target-dog_loss-0.0002657045843079686_dimension-256_depth-3_omega-50.0.webp" /></td>
-			<td><img src="./art/omega/target-dog_loss-0.015615563839673996_dimension-256_depth-3_omega-100.0.webp" /></td>
-			<td><img src="./art/omega/target-dog_loss-0.015671702101826668_dimension-256_depth-3_omega-150.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-0.0018736320780590177_dimension-256_depth-3_omega-1.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-0.0010113067692145705_dimension-256_depth-3_omega-5.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-0.00041115746716968715_dimension-256_depth-3_omega-10.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-2.4936478439485654e-05_dimension-256_depth-3_omega-20.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-7.125861884560436e-05_dimension-256_depth-3_omega-30.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-0.0002657045843079686_dimension-256_depth-3_omega-50.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-0.015615563839673996_dimension-256_depth-3_omega-100.0.webp" /></td>
+			<td><img src="./art/omega/webp/target-dog_loss-0.015671702101826668_dimension-256_depth-3_omega-150.0.webp" /></td>
 		</tr>
 	</tbody>
 
