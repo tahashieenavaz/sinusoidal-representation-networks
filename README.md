@@ -10,15 +10,17 @@ We will try to over-fit neural networks on the following images.
             <td>Rabbit</td>
         </tr>
     </thead>
-    <tr>
-        <td>
-            <img src="./art/original/dog.jpg />
-        </td>
-        <td>
-            <img src="./art/original/nature.jpg />
-        </td>
-        <td>
-            <img src="./art/original/rabbit.jpg />
-        </td>
-    </tr>
+    <tbody>
+        <tr>
+            <td>
+                <img src="./art/original/dog.jpg" />
+            </td>
+            <td>
+                <img src="./art/original/nature.jpg" />
+            </td>
+            <td>
+                <img src="./art/original/rabbit.jpg" />
+            </td>
+        </tr>
+    </tbody>
 </table>
