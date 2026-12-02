@@ -180,7 +180,6 @@ We will try to over-fit neural networks on the following images.
 			<td><img src="./art/rabbit/webp/4d11884e-3df8-4536-813d-1dfc76c607b4.webp" /></td>
 			<td><img src="./art/rabbit/webp/a9a8c705-b1a9-4767-bbce-03efdc4791f6.webp" /></td>
 			<td><img src="./art/rabbit/webp/c1356d18-7e4e-4629-a9a8-7a6dff0e753d.webp" /></td>
-			<td><img src="./art/rabbit/webp/efd0ba61-7eda-4bba-bb87-a45cd50dec1c.webp" /></td>
 		</tr>
 		<tr>
 			<th>8</th>
