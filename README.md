@@ -37,6 +37,23 @@ for epoch in range(1000):
 	# ...
 ```
 
+In all experiments I treated Omega as a **learnable parameter** being initiated at the recorded values. 
+
+Finally, instead of using only trigonometric sine function, I used a special module alternating between sine and cosine, as the gradient of sine and cosine are identical only shifted by some constant. 
+
+```py
+import random
+
+class SirenActivation(torch.nn.Module):
+	def __init__(self, omega: float):
+		super().__init__()
+		self.fn    = random.choice([torch.sin, torch.cos])
+		self.omega = torch.nn.Parameter(torch.tensor(omega))
+
+	def forward(self, x):
+		return self.fn(self.omega * x)
+```
+
 ## Experiments
 
 ### Dimension/Depth
