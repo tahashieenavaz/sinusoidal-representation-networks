@@ -54,6 +54,30 @@ class SirenActivation(torch.nn.Module):
 		return self.fn(self.omega * x)
 ```
 
+## Usage
+
+```py
+from sinusoidal_representation_networks import Siren
+from sinusoidal_representation_networks.functions import get_coordinates
+
+model = Siren(dimension=256, depth=3)
+
+coordinates = get_coordinates(100, 100)
+
+model(coordinates)
+```
+
+
+### Installation
+
+Use PyPI: 
+
+```bash
+pip install sinusoidal-representation-networks
+```
+
+
+
 ## Experiments
 
 ### Dimension/Depth

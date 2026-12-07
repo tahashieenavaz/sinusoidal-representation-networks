@@ -2,8 +2,8 @@ import torch
 from .siren_block import SirenBlock
 
 
-class SirenModel(torch.nn.Module):
-    def __init__(self, dimension, depth):
+class Siren(torch.nn.Module):
+    def __init__(self, dimension: int, depth: int):
         super().__init__()
         dim = dimension
         self.alpha = SirenBlock(2, dim, first=True)
