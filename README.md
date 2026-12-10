@@ -458,6 +458,12 @@ pip install sinusoidal-representation-networks
 
 ### Omega
 
+In this repository's experiments we used a learnable omega and changed the initial omega values for capture the difference: 
+
+```py
+omega = torch.nn.Parameter(torch.tensor(initial_omega))
+```
+
 <table>
 	<thead>
 		<tr>
